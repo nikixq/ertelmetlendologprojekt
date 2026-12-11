@@ -1,0 +1,121 @@
+body {
+            background-color: #f7f6fb;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #171625;
+        }
+
+        .brand {
+            color: #bda6ff;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #11121b, #30234f);
+            color: white;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        .purple {
+            color: #bda6ff;
+        }
+
+        .product-image {
+            width: 230px;
+            height: 230px;
+            margin: 30px auto;
+            border-radius: 50%;
+            background: conic-gradient(
+                #eee9ff,
+                #8b5cf6,
+                #292044,
+                #d9ccff,
+                #8b5cf6,
+                #eee9ff
+            );
+            box-shadow: 0 0 60px #8b5cf6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .product-image div {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #eee9ff, #6541a5, #171625);
+            border: 5px solid white;
+        }
+
+        .btn-purple {
+            background-color: #8b5cf6;
+            color: white;
+            font-weight: bold;
+            padding: 12px 25px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        .btn-purple:hover {
+            background-color: #7041d6;
+            color: white;
+        }
+
+        .feature-card {
+            border: none;
+            border-radius: 15px;
+            padding: 25px;
+            height: 100%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 35px;
+            color: #8b5cf6;
+        }
+
+        .price-section {
+            background-color: #171625;
+            color: white;
+            border-radius: 20px;
+            padding: 40px;
+        }
+
+        .price {
+            font-size: 45px;
+            font-weight: bold;
+            color: #bda6ff;
+        }
+
+        footer {
+            background-color: #11121b;
+            color: #aaa;
+            padding: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero {
+                text-align: center;
+            }
+
+            .price-section {
+                text-align: center;
+            }
+        }
